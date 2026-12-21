@@ -1,0 +1,11 @@
+# Proposed public-portfolio policy. Merge with existing host rules if applicable.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://phd-jorge-lucio.vercel.app/sitemap.xml
